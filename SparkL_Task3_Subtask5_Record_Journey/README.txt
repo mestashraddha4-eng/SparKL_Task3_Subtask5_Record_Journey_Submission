@@ -26,7 +26,7 @@ Important assumptions / confirmations needed
 - All sample student and centre details are fictional.
 - This is a local browser prototype, not a shared database or secure multi-user service.
 
-Run
+Run..
 Open the HTML file in a modern browser. No installation or server is required.
 For the built-in checks, open the “Test journey” tab.
 
